@@ -4,7 +4,7 @@ public class GarbageCollector {
 
 	String name="guru";
 	
-	//to create finalize, write finalize then click cntrl + space.
+	//to create finalize, write finalize then click ctrl + space.
 	@Override
 	protected void finalize() throws Throwable {
 		System.out.println("Object destroyed");
